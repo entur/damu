@@ -77,9 +77,10 @@ mvn package -DskipTests && docker build -t damu:local .
 
 ## Key Files to Review
 
-- `docs/camel-removal.md`: what the move off Camel changed, and the behaviour differences it
-  introduced. Read the *Wire contract*, *Retries and failure handling* and *The release* sections before
-  changing anything under `pubsub/`, `export/` or `aggregation/`.
+- `docs/camel-removal.md`: what is specific to damu after the move off Camel. Read *Wire contract*,
+  *Deliberate differences* and *Preserved on purpose* before changing anything under `pubsub/`, `export/`
+  or `aggregation/`. The general method is the RFC
+  [entur/ror-tasks#48](https://github.com/entur/ror-tasks/issues/48) (Entur internal).
 - `pom.xml`: dependencies and build configuration
 - `README.md`: user-facing documentation
 
