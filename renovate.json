@@ -1,6 +1,0 @@
-{
-  "extends": [
-    "github>entur/ror-renovate-config"
-  ],
-  "separateMinorPatch": true
-}
