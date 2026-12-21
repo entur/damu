@@ -24,7 +24,7 @@
     </scm>
     <properties>
         <entur.helpers.version>7.5.1</entur.helpers.version>
-        <spring-cloud-gcp-dependencies.version>8.4.0</spring-cloud-gcp-dependencies.version>
+        <spring-cloud-gcp-dependencies.version>9.0.0</spring-cloud-gcp-dependencies.version>
         <netex-gtfs-converter-java.version>4.0.7</netex-gtfs-converter-java.version>
         <zt-zip.version>1.18.3</zt-zip.version>
         <commons-csv.version>1.14.1</commons-csv.version>
