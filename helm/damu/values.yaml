@@ -8,6 +8,25 @@ common:
     externalPort: 8080
     internalPort: 8080
   container:
+    env:
+      # JVM flags. The java launcher reads JDK_JAVA_OPTIONS and logs it once at start ("Picked up ...").
+      # The value is in the pod spec, so a change rolls the pods and needs no new image.
+      - name: JDK_JAVA_OPTIONS
+        value: >-
+          -server
+          -Xmx15000m
+          -Xss512k
+          -XX:+UseParallelGC
+          -XX:GCTimeRatio=4
+          -XX:AdaptiveSizePolicyWeight=90
+          -XX:MinHeapFreeRatio=20
+          -XX:MaxHeapFreeRatio=40
+          -XX:ActiveProcessorCount=2
+          -XX:+IgnoreUnrecognizedVMOptions
+          --enable-native-access=ALL-UNNAMED
+          --sun-misc-unsafe-memory-access=allow
+          -Dspring.config.location=/etc/application-config/application.properties
+          -Dfile.encoding=UTF-8
     labels: { customLogRetention: enabled }
     forceReplicas: 1
     # Placeholder only: the common chart requires a value so the chart lints and templates. Every
