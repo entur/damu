@@ -22,9 +22,6 @@ common:
           -XX:MinHeapFreeRatio=20
           -XX:MaxHeapFreeRatio=40
           -XX:ActiveProcessorCount=2
-          -XX:+IgnoreUnrecognizedVMOptions
-          --enable-native-access=ALL-UNNAMED
-          --sun-misc-unsafe-memory-access=allow
           -Dspring.config.location=/etc/application-config/application.properties
           -Dfile.encoding=UTF-8
     labels: { customLogRetention: enabled }
